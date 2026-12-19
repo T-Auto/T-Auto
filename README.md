@@ -27,6 +27,6 @@
 
 <!-- STATS:START -->
 <p align="center">
-  <img alt="star · owner/admin" src="https://img.shields.io/badge/star%20%C2%B7%20owner%2Fadmin-15%2C849-f59e0b?style=flat-square">   <img alt="star · collaborator" src="https://img.shields.io/badge/star%20%C2%B7%20collaborator-10%2C169-bf9bf5?style=flat-square">   <img alt="followers" src="https://img.shields.io/badge/followers-161-58a6ff?style=flat-square">
+  <img alt="star · owner/admin" src="https://img.shields.io/badge/star%20%C2%B7%20owner%2Fadmin-15%2C907-f59e0b?style=flat-square">   <img alt="star · collaborator" src="https://img.shields.io/badge/star%20%C2%B7%20collaborator-10%2C178-bf9bf5?style=flat-square">   <img alt="followers" src="https://img.shields.io/badge/followers-162-58a6ff?style=flat-square">
 </p>
 <!-- STATS:END -->
